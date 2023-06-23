@@ -1071,3 +1071,4 @@
 2023-06-23T00:00:00 - 5 - Add support for new dataset
 2023-06-23T00:00:00 - 6 - Fix minor bugs in data preprocessing
 2023-06-23T00:00:00 - 7 - Improve error handling in API endpoints
+2023-06-23T00:00:00 - 8 - Add unit tests for core modules
