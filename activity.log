@@ -782,3 +782,4 @@
 2024-07-12T00:00:00 - 0 - Adjust hyperparameters for better convergence
 2024-07-12T00:00:00 - 1 - Update project structure
 2024-07-12T00:00:00 - 2 - Optimize training loop
+2024-07-12T00:00:00 - 3 - Fix minor bugs in data preprocessing
